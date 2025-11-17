@@ -1,0 +1,36 @@
+*{
+    font-family:monospace;
+    font-size: 11px;
+    text-align: center;
+    color: hsl(228, 45%, 44%);
+}
+
+body{
+    background-color: lightblue;
+}
+
+.qr-code{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.content{
+    width:200px;
+    height:290px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px;
+    
+}
+
+.content img{
+    width:200px;
+    height: 200px;
+}
+
+
+.content p{
+    opacity: 40%;
+}
